@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal IT portfolio of Donjie M. Moldez, aspiring Frontend Developer." />
+  <title>Donjie M. Moldez | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">D</span><span>donjie<span class="accent">.</span></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</div>
+        <p class="hello">Hello, I'm</p>
+        <h1>Donjie M.<br><span class="gradient-text">Moldez.</span></h1>
+        <h2>Aspiring <span class="accent">Frontend Developer</span></h2>
+        <p class="hero-description">I’m an IT student who enjoys building clean, useful, and easy-to-use web experiences. I’m currently learning, creating projects, and improving my skills one step at a time.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-ghost" href="#contact">Get in touch</a></div>
+        <div class="social-links"><a href="https://github.com/donjiemoldez27-code" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>Based in the Philippines</span></div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Decorative developer workspace illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card"><div class="window-bar"><i></i><i></i><i></i><span>about-me.js</span></div><div class="code-lines"><p><span class="code-purple">const</span> developer = {</p><p class="indent"><span class="code-blue">name</span>: <span class="code-green">'Donjie'</span>,</p><p class="indent"><span class="code-blue">role</span>: <span class="code-green">'Frontend Developer'</span>,</p><p class="indent"><span class="code-blue">learning</span>: [</p><p class="indent2"><span class="code-green">'React'</span>, <span class="code-green">'JavaScript'</span>,</p><p class="indent2"><span class="code-green">'UI Design'</span></p><p class="indent">],</p><p class="indent"><span class="code-blue">mindset</span>: <span class="code-green">'Keep improving'</span></p><p>};</p><p class="code-comment">// always building something new ✦</p></div></div>
+        <div class="floating-chip chip-top">&lt;/&gt; <span>Building for the web</span></div><div class="floating-chip chip-bottom"><span class="chip-star">✳</span> Learning by doing</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><p class="section-kicker">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">who I am.</span></h2></div>
+      <div class="about-grid"><div class="about-main reveal"><p class="large-copy">I’m at the beginning of my journey in tech, and I’m excited to keep growing.</p><p>I enjoy learning how websites work and turning ideas into simple interfaces people can use. Through school activities and personal practice, I’ve explored frontend development, basic database work, and system planning.</p><p>I may still be learning, but I’m willing to put in the work, solve problems, and improve with every project.</p></div><div class="about-note reveal"><span class="note-icon">✦</span><h3>My approach</h3><p>Stay curious. Build, test, learn from mistakes, and make the next version better.</p><div class="note-line"></div><span class="note-caption">CURRENT FOCUS</span><strong>Frontend development & UI</strong></div></div>
+    </section>
+
+    <section class="section projects-section" id="projects"><div class="container">
+      <div class="section-heading reveal"><p class="section-kicker">02 / SELECTED WORK</p><h2>Things I've been <span class="gradient-text">working on.</span></h2><p class="section-subtitle">A few school and practice projects that helped me explore how digital systems are planned and built.</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal"><div class="project-art art-event"><div class="mini-top"><span>EVENTHUB</span><span>•••</span></div><div class="mini-title">Campus events,<br><b>all in one place.</b></div><div class="mini-event"><span class="mini-date">JUN<br><b>18</b></span><span><b>Student Tech Meetup</b><small>Registration open</small></span><i>↗</i></div><div class="art-label">01 / WEB PLATFORM</div></div><div class="project-info"><div class="project-meta"><span>01</span><span>COURSE PROJECT</span></div><h3>Student Event Management Platform</h3><p><b>Problem:</b> Students need one place to view campus events and register. <b>My role:</b> Worked on the frontend structure and interface as part of a student project.</p><div class="tag-list"><span>React</span><span>Vite</span><span>Tailwind CSS</span></div><div class="project-links"><span>Academic project · In development</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art art-water"><div class="water-header"><span>PUREFLOW</span><span class="water-pill">ORDER ONLINE</span></div><div class="water-content"><small>WATER REFILLING SERVICE</small><h3>Fresh water.<br>At your door.</h3><div class="water-bottle"></div><div class="water-order">Delivery log <span>View orders ↗</span></div></div><div class="art-label">02 / SYSTEM WIREFRAME</div></div><div class="project-info"><div class="project-meta"><span>02</span><span>UI/UX ACTIVITY</span></div><h3>Water Refilling Order & Delivery Log</h3><p><b>Problem:</b> Manual order tracking can make deliveries harder to monitor. <b>My role:</b> Planned the screens and user flow for recording orders and deliveries.</p><div class="tag-list"><span>Wireframing</span><span>UI Design</span><span>System Flow</span></div><div class="project-links"><span>Academic prototype · Design stage</span></div></div></article>
+        <article class="project-card reveal"><div class="project-art art-pizza"><div class="pizza-nav"><span>SLICE<span class="accent">.</span></span><span>MENU　 ABOUT　 CART</span></div><div class="pizza-content"><small>MADE FRESH, MADE FOR YOU</small><h3>Your next<br><em>favorite slice.</em></h3><div class="pizza-circle"><span>✳</span></div><div class="pizza-order">ORDER YOUR PIZZA <b>↗</b></div></div><div class="art-label">03 / LOW-FI PROTOTYPE</div></div><div class="project-info"><div class="project-meta"><span>03</span><span>DESIGN ACTIVITY</span></div><h3>Pizza Ordering System</h3><p><b>Problem:</b> Customers need a clear way to choose and order pizza. <b>My role:</b> Created a low-fidelity screen concept to show the basic ordering process.</p><div class="tag-list"><span>Prototyping</span><span>UI Layout</span><span>User Journey</span></div><div class="project-links"><span>Academic prototype · Design stage</span></div></div></article>
+      </div>
+      <p class="project-disclaimer">These are academic projects and prototypes. Descriptions reflect the work and planning completed; live demos and repository links can be added when available.</p>
+    </div></section>
+
+    <section class="section container" id="skills"><div class="section-heading reveal"><p class="section-kicker">03 / TOOLKIT</p><h2>Tools I'm learning <span class="gradient-text">and using.</span></h2></div><div class="skills-grid">
+      <div class="skill-group reveal"><div class="skill-icon">⌘</div><h3>Languages</h3><p>HTML5 · CSS3 · JavaScript</p><span class="skill-level">FOUNDATION</span></div>
+      <div class="skill-group reveal"><div class="skill-icon">▧</div><h3>Frameworks & Tools</h3><p>React · Vite · Tailwind CSS · VS Code</p><span class="skill-level">LEARNING & PRACTICE</span></div>
+      <div class="skill-group reveal"><div class="skill-icon">◫</div><h3>Database</h3><p>MySQL · Basic SQL</p><span class="skill-level">COURSEWORK</span></div>
+      <div class="skill-group reveal"><div class="skill-icon">◇</div><h3>Design & Workflow</h3><p>Wireframing · Git · GitHub · Responsive Layout</p><span class="skill-level">PRACTICE</span></div>
+    </div></section>
+
+    <section class="section experience-section" id="experience"><div class="container"><div class="section-heading reveal"><p class="section-kicker">04 / EXPERIENCE & LEARNING</p><h2>Where I'm <span class="gradient-text">building experience.</span></h2></div><div class="timeline">
+      <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">EDUCATION</div><div><h3>Information Technology Student</h3><p>Coursework and hands-on activities involving web development, networking, databases, information assurance, and system design.</p></div></div>
+      <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">OJT</div><div><h3>On-the-Job Training · Fast-Food Setting</h3><p>Completed an OJT experience in a fast-food environment, gaining exposure to workplace routines, teamwork, and following operational procedures.</p></div></div>
+      <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-date">WORK EXPERIENCE</div><div><h3>Delivery Rider & Part-Time Warehouse Assistant</h3><p>Previous work experience that helped me practice responsibility, time management, coordination, and attention to tasks.</p></div></div>
+    </div><p class="experience-note">Certifications and hackathons: none listed yet. This section can be updated as new credentials are earned.</p></div></section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner reveal"><p class="section-kicker">05 / CONTACT</p><h2>Have a project or<br><span class="gradient-text">an opportunity?</span></h2><p>I'm open to learning opportunities, collaboration, and connecting with people in tech.</p><a class="button button-primary" href="mailto:YOUR_EMAIL_HERE?subject=Hello%20Donjie">Say hello <span>↗</span></a><div class="contact-foot"><span>Donjie M. Moldez</span><span>Philippines · Aspiring Frontend Developer</span></div></div></section>
+  </main>
+  <footer class="footer"><div class="container"><span>© <span id="year"></span> Donjie M. Moldez</span><span>Built with curiosity &amp; consistency.</span><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
